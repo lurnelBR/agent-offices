@@ -1,0 +1,35 @@
+{
+  "description": "A living office building for your AI agents: agents get desks, ask for help, and the building adapts to your usage.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./src/core/building.js",
+    "./adapt": "./src/adapt/usage.js",
+    "./adapters": "./src/adapters/index.js",
+    "./server": "./src/server/bridge.js"
+  },
+  "keywords": [
+    "ai-agents",
+    "claude",
+    "pixel-art",
+    "dashboard",
+    "human-in-the-loop"
+  ],
+  "license": "MIT",
+  "files": [
+    "src",
+    "examples",
+    "docs/ARCHITECTURE.md",
+    "docs/assets",
+    "CHANGELOG.md"
+  ],
+  "name": "agent-offices",
+  "scripts": {
+    "start": "node examples/demo/serve.js",
+    "test": "node --test",
+    "bridge": "node src/server/bridge.js"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
