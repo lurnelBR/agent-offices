@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Agent Offices — demo</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #101418; color: #e8edf2; margin: 0; padding: 24px; }
+  h1 { font-size: 20px; } .sub { color: #93a1b0; margin-top: -8px; }
+  .floor { background: #1a2129; border: 1px solid #2a3542; border-radius: 12px; padding: 14px 16px; margin: 12px 0; }
+  .floor.idle { opacity: .45; }
+  .floor h2 { font-size: 15px; margin: 0 0 10px; }
+  .agents { display: flex; flex-wrap: wrap; gap: 10px; }
+  .agent { background: #232e3a; border-radius: 10px; padding: 10px 12px; min-width: 170px; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
+  .working { background: #35d07f; } .waiting { background: #ffb020; } .idle { background: #7d8a99; }
+  .error { background: #ff5252; } .offline { background: #45525f; }
+  .task { color: #aeb9c6; font-size: 13px; margin-top: 4px; }
+  .banner { background: #3a2f10; border: 1px solid #ffb020; border-radius: 12px; padding: 14px 16px; margin: 16px 0; }
+  button { background: #2b6cb0; color: #fff; border: 0; border-radius: 8px; padding: 7px 12px; margin-right: 8px; cursor: pointer; }
+  button.ghost { background: #2a3542; }
+  input { background: #101418; color: #e8edf2; border: 1px solid #2a3542; border-radius: 8px; padding: 7px 10px; width: 260px; }
+  #log { color: #93a1b0; font-size: 13px; white-space: pre-line; margin-top: 16px; }
+</style>
+</head>
+<body>
+<h1>🏢 Agent Offices</h1>
+<p class="sub">Demo data only. Agents register → they appear. Agents ask → you answer. Idle floors fade.</p>
+<div id="banner"></div>
+<div id="building"></div>
+<button id="spawn">＋ Spawn a random agent</button>
+<div id="log"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
