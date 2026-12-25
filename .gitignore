@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+state.local.json
+state.json
+state.json.tmp
+state.json.idempotency.json
